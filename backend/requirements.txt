@@ -1,0 +1,5 @@
+fastapi==0.110.0
+uvicorn==0.30.1
+rdkit-pypi==2022.3.5
+pydantic==2.7.0
+requests==2.31.0
